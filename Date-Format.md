@@ -1,3 +1,7 @@
+parameters `param` and `type`
+* `param` variable date string
+* `type` tampilan date yang akan dipakai
+
 ```
 DateTime now = DateTime.now();
   String result = '';
